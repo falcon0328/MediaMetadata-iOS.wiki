@@ -5,6 +5,6 @@ MediaMetadata-iOSリポジトリのWikiページです。
 
 各種情報へは以下のページから参考にしてください。
 
-[利用向け（README.md）]()
+[利用者向け（README.md）](https://github.com/falcon0328/MediaMetadata-iOS/blob/master/README.md)
 
 [[開発者向け]]
